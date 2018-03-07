@@ -1,0 +1,2 @@
+Treinamento em AspNet Core2 feito nas instalações da PDM em Alcântara entre os dias 14/01/2018 e 22/02/2018
+Aplicação Cadê Meu Médico criada de ponta a ponta, observando as melhores práticas de desenvolvimento de software
